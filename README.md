@@ -1,4 +1,3 @@
-
 # Hotel Management System
 
 ## Project Overview
@@ -31,20 +30,40 @@ Management of restaurant operations.
 ## Technologies Used
 
 - Java
+
 - Java Swing
 - MySQL
-- JDBC (if used in your project)
+- JDBC
 
 ## Application Screenshots
 
 ### Login Page
-![Login Page](screenshots/login.png)
+![Login Page](screenshots/loginHotel.png)
 
 ### Manager Dashboard
-![Manager Dashboard](screenshots/manager-dashboard.png)
+![Manager Dashboard](screenshots/managerDashboard.png)
 
-### Department Dashboards
-Add screenshots of the employee, hotel, stock, and restaurant dashboards here.
+### Employee Management
+![Employee Management](screenshots/employeeManagement.png)
+
+### Employee List
+![Employee List](screenshots/employeeList.png)
+
+### Hotel Management
+![Hotel Management](screenshots/hotelManagement.png)
+
+### Stock Management
+![Stock Management](screenshots/stockManagement.png)
+
+### Restaurant Manager Dashboard
+![Restaurant Manager Dashboard](screenshots/restaurantManagerDashboard.png)
+
+### Restaurant Management
+![Restaurant Management](screenshots/restaurantManagement.png)
+
+### Settings and Access
+![Settings and Access](screenshots/settingsAccess.png)
+
 
 ## Installation
 
@@ -60,6 +79,4 @@ Add screenshots of the employee, hotel, stock, and restaurant dashboards here.
 
 Mohamed El Ayssaly
 
-LinkedIn:
-https://www.linkedin.com/in/mohamed-el-ayssaly-57521a27a
-s
+LinkedIn: https://www.linkedin.com/in/mohamed-el-ayssaly-57521a27as
